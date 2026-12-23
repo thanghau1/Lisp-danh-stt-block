@@ -10,10 +10,10 @@ Lệnh: `DSTTTBL` hoặc `DANHSOTHUTUTHEOBLOCK`
 3. Chọn kiểu đánh số trong bảng, bấm OK rồi quét chọn vùng block.
 
 ## Tự động commit (Windows, cần cài Git)
-Bấm đúp `CAI-DAT-tu-dong-commit.bat` một lần. Từ đó, mỗi khi lưu file `.lsp`
+Bấm đúp `CAI-DAT-tu-dong-commit.bat` một lần. Từ đó, mỗi khi lưu `DSTTTBL.lsp`
 trong thư mục này, thay đổi được tự commit và đẩy lên GitHub sau khoảng 10-20 giây.
 Công cụ tự chạy lại mỗi khi đăng nhập Windows.
 
-Lưu ý: repo công khai, mọi file `.lsp` đặt trong thư mục này đều sẽ được đưa lên.
+Chỉ `DSTTTBL.lsp` được tự đẩy lên; file khác trong thư mục không bị đụng đến.
 
 Tắt: đóng cửa sổ PowerShell đang chạy, rồi xóa `Tu dong commit DSTTTBL` trong `shell:startup`.

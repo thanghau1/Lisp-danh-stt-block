@@ -1,4 +1,4 @@
-# Tu dong commit va push cac file .lsp trong thu muc nay len GitHub
+# Tu dong commit va push file DSTTTBL.lsp len GitHub
 param([switch]$Install)
 
 $repoUrl = 'https://github.com/thanghau1/Lisp-danh-stt-block.git'
@@ -49,12 +49,12 @@ if ($LASTEXITCODE -ne 0) {
 if (-not (git config user.name))  { git config user.name 'thanghau1' }
 if (-not (git config user.email)) { git config user.email 'thanghau1@users.noreply.github.com' }
 
-Write-Host 'Dang theo doi file .lsp. Thu nho cua so nay, dung dong.' -ForegroundColor Green
+Write-Host 'Dang theo doi file DSTTTBL.lsp. Thu nho cua so nay, dung dong.' -ForegroundColor Green
 
 while ($true) {
-    if (git status --porcelain -- '*.lsp') {
+    if (git status --porcelain -- 'DSTTTBL.lsp') {
         Start-Sleep -Seconds 10   # cho luu file xong
-        git add -A -- '*.lsp'
+        git add -A -- 'DSTTTBL.lsp'
         git commit -q -m ('Tu dong: cap nhat lisp ' + (Get-Date -Format 'yyyy-MM-dd HH:mm'))
     }
     $ahead = git rev-list --count origin/main..HEAD
